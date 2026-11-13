@@ -224,7 +224,7 @@ RMII pin mapping (ESP32-P4 GPIO):
 
 <p align="center"><img alt="ESP32-P4C5-Module Dev Board schematic" src="./images/schematic.jpg" width="900" /></p>
 
-Full schematic PDF: [docs/ESP32-P4C5-Module_Schematic_V1.3.pdf](./docs/ESP32-P4C5-Module_Schematic_V1.3.pdf).
+Full schematic PDF: [docs/ESP32-P4C5-Module_Schematic_V1.5.pdf](./docs/ESP32-P4C5-Module_Schematic_V1.5.pdf).
 
 ### Hardware Revisions
 
@@ -233,6 +233,7 @@ Full schematic PDF: [docs/ESP32-P4C5-Module_Schematic_V1.3.pdf](./docs/ESP32-P4C
 | 20251023 | V1.1 | Initial release                                                                                  |
 | 20251024 | V1.2 | PCB optimization; added input TVS                                                                |
 | 20260228 | V1.3 | MIPI-CSI reset pull-up changed to 1.8 V (open-drain IO recommended); carrier compatible with P4C6 and P4C5 modules |
+| 20260901 | V1.5 | Added configurable 0 Ω C5/C6 BOOT-selection links                                                |
 
 ## Core Board
 
@@ -305,7 +306,7 @@ devboard-esp32p4c5_module/
 
 - [ESP32-P4C5-Module User Guide (EN)](./docs/ESP32-P4C5-Module_UserGuide_EN_20260910.pdf)
 - [ESP32-P4C5-Module 使用指南 (CN, includes schematic)](./docs/ESP32-P4C5-Module_UserGuide_CN_20260910.pdf)
-- [ESP32-P4C5-Module Carrier Schematic V1.3](./docs/ESP32-P4C5-Module_Schematic_V1.3.pdf)
+- [ESP32-P4C5-Module Carrier Schematic V1.5](./docs/ESP32-P4C5-Module_Schematic_V1.5.pdf)
 - [4-inch enclosure front STEP V1.0](./docs/ESP32-P4C5-Module_Enclosure_4inch_Front_V1.0.step)
 - [4-inch enclosure back STEP V1.0](./docs/ESP32-P4C5-Module_Enclosure_4inch_Back_V1.0.step)
 - [3.95-inch camera 180° flip-case STEP](./docs/ESP32-P4C5-Module_Enclosure_3.95inch_CameraFlip180.step)

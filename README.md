@@ -219,7 +219,7 @@ RMII 引脚分配（ESP32-P4 GPIO）：
 
 <p align="center"><img alt="ESP32-P4C5-Module 开发板原理图" src="./images/schematic.jpg" width="900" /></p>
 
-完整原理图 PDF 见 [docs/ESP32-P4C5-Module_Schematic_V1.3.pdf](./docs/ESP32-P4C5-Module_Schematic_V1.3.pdf)。
+完整原理图 PDF 见 [docs/ESP32-P4C5-Module_Schematic_V1.5.pdf](./docs/ESP32-P4C5-Module_Schematic_V1.5.pdf)。
 
 ### 硬件版本
 
@@ -228,6 +228,7 @@ RMII 引脚分配（ESP32-P4 GPIO）：
 | 20251023 | V1.1 | 初始发布                                                             |
 | 20251024 | V1.2 | 优化 PCB，增加电源输入 TVS                                           |
 | 20260228 | V1.3 | MIPI-CSI 接口复位上拉改为 1.8 V，IO 建议使用开漏输出；底板兼容 P4C6 与 P4C5 模组 |
+| 20260901 | V1.5 | 增加 C5/C6 BOOT 选择跳线（0 Ω 可配置）                              |
 
 ## 搭载核心板
 
@@ -299,7 +300,7 @@ devboard-esp32p4c5_module/
 
 - [ESP32-P4C5-Module 使用指南（中文，含原理图）](./docs/ESP32-P4C5-Module_UserGuide_CN_20260910.pdf)
 - [ESP32-P4C5-Module User Guide（英文）](./docs/ESP32-P4C5-Module_UserGuide_EN_20260910.pdf)
-- [ESP32-P4C5-Module 底板原理图 V1.3](./docs/ESP32-P4C5-Module_Schematic_V1.3.pdf)
+- [ESP32-P4C5-Module 底板原理图 V1.5](./docs/ESP32-P4C5-Module_Schematic_V1.5.pdf)
 - [4 英寸外壳前壳 STEP V1.0](./docs/ESP32-P4C5-Module_Enclosure_4inch_Front_V1.0.step)
 - [4 英寸外壳后壳 STEP V1.0](./docs/ESP32-P4C5-Module_Enclosure_4inch_Back_V1.0.step)
 - [3.95 英寸摄像头 180° 翻转壳 STEP](./docs/ESP32-P4C5-Module_Enclosure_3.95inch_CameraFlip180.step)
