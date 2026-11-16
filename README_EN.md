@@ -226,6 +226,8 @@ RMII pin mapping (ESP32-P4 GPIO):
 
 Full schematic PDF: [docs/ESP32-P4C5-Module_Schematic_V1.5.pdf](./docs/ESP32-P4C5-Module_Schematic_V1.5.pdf).
 
+Carrier PCBA 3D model (STEP): [docs/ESP32-P4C5-Module_Carrier_V1.5.step](./docs/ESP32-P4C5-Module_Carrier_V1.5.step), for enclosure and mechanical design.
+
 ### Hardware Revisions
 
 | Date     | Rev  | Changes                                                                                          |
@@ -307,6 +309,7 @@ devboard-esp32p4c5_module/
 - [ESP32-P4C5-Module User Guide (EN)](./docs/ESP32-P4C5-Module_UserGuide_EN_20260910.pdf)
 - [ESP32-P4C5-Module 使用指南 (CN, includes schematic)](./docs/ESP32-P4C5-Module_UserGuide_CN_20260910.pdf)
 - [ESP32-P4C5-Module Carrier Schematic V1.5](./docs/ESP32-P4C5-Module_Schematic_V1.5.pdf)
+- [ESP32-P4C5-Module Carrier STEP V1.5](./docs/ESP32-P4C5-Module_Carrier_V1.5.step)
 - [4-inch enclosure front STEP V1.0](./docs/ESP32-P4C5-Module_Enclosure_4inch_Front_V1.0.step)
 - [4-inch enclosure back STEP V1.0](./docs/ESP32-P4C5-Module_Enclosure_4inch_Back_V1.0.step)
 - [3.95-inch camera 180° flip-case STEP](./docs/ESP32-P4C5-Module_Enclosure_3.95inch_CameraFlip180.step)

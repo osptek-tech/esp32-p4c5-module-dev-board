@@ -221,6 +221,8 @@ RMII 引脚分配（ESP32-P4 GPIO）：
 
 完整原理图 PDF 见 [docs/ESP32-P4C5-Module_Schematic_V1.5.pdf](./docs/ESP32-P4C5-Module_Schematic_V1.5.pdf)。
 
+底板 PCBA 3D 模型（STEP）见 [docs/ESP32-P4C5-Module_Carrier_V1.5.step](./docs/ESP32-P4C5-Module_Carrier_V1.5.step)，可用于外壳与结构设计。
+
 ### 硬件版本
 
 | 日期     | 版本 | 更改内容                                                             |
@@ -301,6 +303,7 @@ devboard-esp32p4c5_module/
 - [ESP32-P4C5-Module 使用指南（中文，含原理图）](./docs/ESP32-P4C5-Module_UserGuide_CN_20260910.pdf)
 - [ESP32-P4C5-Module User Guide（英文）](./docs/ESP32-P4C5-Module_UserGuide_EN_20260910.pdf)
 - [ESP32-P4C5-Module 底板原理图 V1.5](./docs/ESP32-P4C5-Module_Schematic_V1.5.pdf)
+- [ESP32-P4C5-Module 底板 STEP V1.5](./docs/ESP32-P4C5-Module_Carrier_V1.5.step)
 - [4 英寸外壳前壳 STEP V1.0](./docs/ESP32-P4C5-Module_Enclosure_4inch_Front_V1.0.step)
 - [4 英寸外壳后壳 STEP V1.0](./docs/ESP32-P4C5-Module_Enclosure_4inch_Back_V1.0.step)
 - [3.95 英寸摄像头 180° 翻转壳 STEP](./docs/ESP32-P4C5-Module_Enclosure_3.95inch_CameraFlip180.step)
