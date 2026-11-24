@@ -252,8 +252,8 @@ The following models can be used with this board:
 
 | Model  | Interface | GitHub | Gitee |
 | ------ | --------- | ------ | ----- |
-| SC2336 | MIPI CSI  | [Link](https://github.com/osptek/camera-mipi-csi-sc2336) | [Link](https://gitee.com/osptek/camera-mipi-csi-sc2336) |
-| OV2710 | MIPI CSI  | [Link](https://github.com/osptek/camera-mipi-csi-ov2710) | [Link](https://gitee.com/osptek/camera-mipi-csi-ov2710) |
+| SC2336 | MIPI CSI  | [Link](https://github.com/osptek/accessory-camera-mipi-sc2336) | [Link](https://gitee.com/osptek/accessory-camera-mipi-sc2336) |
+| OV2710 | MIPI CSI  | [Link](https://github.com/osptek/accessory-camera-mipi-ov2710) | [Link](https://gitee.com/osptek/accessory-camera-mipi-ov2710) |
 
 ## Get Started
 

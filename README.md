@@ -247,8 +247,8 @@ RMII 引脚分配（ESP32-P4 GPIO）：
 
 | 型号 | 接口 | GitHub | Gitee |
 | ---- | ---- | ------ | ----- |
-| SC2336 | MIPI CSI | [链接](https://github.com/osptek/camera-mipi-csi-sc2336) | [链接](https://gitee.com/osptek/camera-mipi-csi-sc2336) |
-| OV2710 | MIPI CSI | [链接](https://github.com/osptek/camera-mipi-csi-ov2710) | [链接](https://gitee.com/osptek/camera-mipi-csi-ov2710) |
+| SC2336 | MIPI CSI | [链接](https://github.com/osptek/accessory-camera-mipi-sc2336) | [链接](https://gitee.com/osptek/accessory-camera-mipi-sc2336) |
+| OV2710 | MIPI CSI | [链接](https://github.com/osptek/accessory-camera-mipi-ov2710) | [链接](https://gitee.com/osptek/accessory-camera-mipi-ov2710) |
 
 ## 快速开始
 
